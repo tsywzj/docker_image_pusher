@@ -27,5 +27,6 @@
 # gdy666/lucky
 # hanfangyuan/dify-on-wecha
 #henrygd/beszel-agent
-ghcr.io/yusing/godoxy:v0.34.1
+ghcr.io/yusing/godoxy:latest
 ghcr.io/yusing/socket-proxy:latest
+ghcr.io/yusing/godoxy-frontend:latest
