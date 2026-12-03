@@ -18,7 +18,7 @@
 # linuxserver/jackett:latest
 # nyanmisaka/jellyfin
 # fallenbagel/jellyseerr:latest
-jxxghp/moviepilot-v3
+#jxxghp/moviepilot-v3
 #lscr.io/linuxserver/qbittorrent
 #lscr.io/linuxserver/resilio-sync
 #linuxserver/transmission
@@ -27,3 +27,5 @@ jxxghp/moviepilot-v3
 # gdy666/lucky
 # hanfangyuan/dify-on-wecha
 #henrygd/beszel-agent
+ghcr.io/yusing/godoxy:v0.34.1
+ghcr.io/yusing/socket-proxy:latest
